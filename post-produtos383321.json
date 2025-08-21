@@ -1,0 +1,29 @@
+{
+    "nomeProduto": "Empréstimo pessoal",
+    "taxaJurosMensal": "3,35",
+    "valorTotal": "4926200",
+    "qtdParcelas": "4",
+    "valorParcela": "1336391",
+    "memoria": [
+        {
+            "amortizacao": "1171363",
+            "juros": "165028",
+            "saldo": "3754837"
+        },
+        {
+            "amortizacao": "1210604",
+            "juros": "125787",
+            "saldo": "2544232"
+        },
+        {
+            "amortizacao": "1251159",
+            "juros": "85232",
+            "saldo": "1293073"
+        },
+        {
+            "amortizacao": "1293073",
+            "juros": "43318",
+            "saldo": "0"
+        }
+    ]
+}

@@ -1,0 +1,99 @@
+{
+    "nomeProduto": "Crédito do Trabalhador",
+    "taxaJurosMensal": "2,63",
+    "valorTotal": "2770700",
+    "qtdParcelas": "18",
+    "valorParcela": "195205",
+    "memoria": [
+        {
+            "amortizacao": "122336",
+            "juros": "72869",
+            "saldo": "2648364"
+        },
+        {
+            "amortizacao": "125553",
+            "juros": "69652",
+            "saldo": "2522811"
+        },
+        {
+            "amortizacao": "128855",
+            "juros": "66350",
+            "saldo": "2393956"
+        },
+        {
+            "amortizacao": "132244",
+            "juros": "62961",
+            "saldo": "2261712"
+        },
+        {
+            "amortizacao": "135722",
+            "juros": "59483",
+            "saldo": "2125990"
+        },
+        {
+            "amortizacao": "139292",
+            "juros": "55914",
+            "saldo": "1986698"
+        },
+        {
+            "amortizacao": "142955",
+            "juros": "52250",
+            "saldo": "1843743"
+        },
+        {
+            "amortizacao": "146715",
+            "juros": "48490",
+            "saldo": "1697028"
+        },
+        {
+            "amortizacao": "150573",
+            "juros": "44632",
+            "saldo": "1546455"
+        },
+        {
+            "amortizacao": "154533",
+            "juros": "40672",
+            "saldo": "1391922"
+        },
+        {
+            "amortizacao": "158598",
+            "juros": "36608",
+            "saldo": "1233324"
+        },
+        {
+            "amortizacao": "162769",
+            "juros": "32436",
+            "saldo": "1070555"
+        },
+        {
+            "amortizacao": "167050",
+            "juros": "28156",
+            "saldo": "903506"
+        },
+        {
+            "amortizacao": "171443",
+            "juros": "23762",
+            "saldo": "732063"
+        },
+        {
+            "amortizacao": "175952",
+            "juros": "19253",
+            "saldo": "556111"
+        },
+        {
+            "amortizacao": "180579",
+            "juros": "14626",
+            "saldo": "375531"
+        },
+        {
+            "amortizacao": "185329",
+            "juros": "9876",
+            "saldo": "190203"
+        },
+        {
+            "amortizacao": "190203",
+            "juros": "5002",
+            "saldo": "0"
+        }
+    ]
+}

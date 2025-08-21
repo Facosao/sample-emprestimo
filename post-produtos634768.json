@@ -1,0 +1,24 @@
+{
+    "nomeProduto": "Antecipação saque aniversário",
+    "taxaJurosMensal": "2,86",
+    "valorTotal": "4137800",
+    "qtdParcelas": "3",
+    "valorParcela": "1458902",
+    "memoria": [
+        {
+            "amortizacao": "1340561",
+            "juros": "118341",
+            "saldo": "2797239"
+        },
+        {
+            "amortizacao": "1378901",
+            "juros": "80001",
+            "saldo": "1418338"
+        },
+        {
+            "amortizacao": "1418338",
+            "juros": "40564",
+            "saldo": "0"
+        }
+    ]
+}

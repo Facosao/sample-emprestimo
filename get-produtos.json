@@ -1,0 +1,34 @@
+{
+    "produtos": [
+        {
+            "id": "383321",
+            "nome": "Empréstimo pessoal",
+            "prazoMaximo": 48,
+            "taxaJurosAnual": "18,75"
+        },
+        {
+            "id": "943045",
+            "nome": "Empréstimo consignado",
+            "prazoMaximo": 72,
+            "taxaJurosAnual": "14,20"
+        },
+        {
+            "id": "798562",
+            "nome": "Crédito do Trabalhador",
+            "prazoMaximo": 36,
+            "taxaJurosAnual": "16,90"
+        },
+        {
+            "id": "634768",
+            "nome": "Antecipação saque aniversário",
+            "prazoMaximo": 12,
+            "taxaJurosAnual": "12,50"
+        },
+        {
+            "id": "530575",
+            "nome": "Financiamento habitacional",
+            "prazoMaximo": 144,
+            "taxaJurosAnual": "9,80"
+        }
+    ]
+}
